@@ -21,17 +21,71 @@
 title: Henry LeCompte
 email: HenryLeC@umich.edu
 description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
+  Welcome to my resume and blog website. You can find my blog posts at /blog 
+  mainly concerning FPGA development and whatever else I find interesting.
+  You can also view my resume on the homepage
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://henrylec.dev" # the base hostname & protocol for your site, e.g. http://example.com
 github_username:  HenryLeC
+linkedin_username: henry-lecompte
+
+sass:
+  sass_dir: _sass
+  style: compressed
 
 # Build settings
-theme: minima
 plugins:
   - jekyll-feed
+
+# Resume settings
+resume_avatar:                  "true"
+resume_name:                    "Henry LeCompte"
+resume_title:                   "CompE & Math @ UMich Engineering"
+
+# used for the contact button in _layouts/resume.html
+resume_contact_email:           "henrylec@umich.edu"
+
+# the next two items are used for schema itemprops in _layouts/resume.html
+resume_contact_telephone:       "305-873-4510"
+resume_contact_address:         "742 Evergreen Terrace, Springfield"
+
+resume_header_contact_info:     "<p></p>(305) 873-4510 | henrylec@umich.edu"
+display_header_contact_info:    "true"
+
+resume_header_intro: "<p>I am a Computer Engineering and Mathematics student at the University of Michigan looking to gain experience in low-latency and high-throughput FPGA systems.</p>"
+
+# use "yes" to display the email contact button,
+# "no" to display an "I'm not looking for work" message,
+# or remove the resume_looking_for_work option entirely
+# to leave blank
+resume_looking_for_work:        "yes"
+
+# Decide which sections to use
+# comment out to hide
+resume_section_experience:      true
+resume_section_education:       true
+resume_section_projects:        true
+resume_section_skills:          false
+resume_section_recognition:     false
+resume_section_links:           false
+resume_section_associations:    false
+# resume_section_interests:       true
+
+# Resume social links
+# uncomment the options you wish to display, and add your own URL
+resume_social_links:
+  resume_github_url:            "https://github.com/HenryLeC"
+  # resume_twitter_url:           "http://twitter.com/jglovier"
+  # resume_dribbble_url:          "https://dribbble.com/jag"
+  # resume_facebook_url:          "insert Facebook URL here"
+  resume_linkedin_url:          "https://www.linkedin.com/in/henry-lecompte"
+  # resume_instagram_url:         "insert your Instagram URL here"
+  resume_website_url:           "https://henrylec.dev"
+  # resume_medium_url:            "https://medium.com/@jglovier"
+resume_print_social_links:      true
+
+# Design settings
+resume_theme:                   default
 
 # Exclude from processing.
 # The following items will not be processed, by default.

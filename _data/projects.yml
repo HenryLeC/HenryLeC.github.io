@@ -1,0 +1,24 @@
+- project: Pipelined RISCV Core 
+  tech: Verilog, Wishbone, UART
+  duration: December 2025 &mdash; Present
+  # url: "#"
+  # url_title: #
+  description:
+  bullets:
+    - Implemented 64 bit RISCV core with integer multiply in Verilog
+    - von Neumann Architecture to allow loading programs at runtime
+    - Compiled GCC for the core and tested multiple programs
+    - Memory access and UART interface implemented with fully compliant Wishbone bus
+
+
+- project: FPGA Matrix Multiplier
+  tech: Verilog, C++, Arduino, Quartus
+  duration: August &mdash; December 2025
+  url: "https://github.com/HenryLeC/matrix_multiply"
+  url_title: "github.com/HenryLeC/matrix_multiply"
+  description:
+  bullets:
+    - Developed RTL logic in Verilog to multiply 3x3 matrices streamed over AXI4-Stream compliant bus.
+    - Implemented on Altera MAX10M08 Development board using Quartus
+    - Fully verified design with Verilog testbenches and validated on device with Altera SignalTap
+    - Wrote Arduino Code in C++ to interact with FPGA with tight timing constraints

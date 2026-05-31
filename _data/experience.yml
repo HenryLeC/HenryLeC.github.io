@@ -1,0 +1,27 @@
+- company: Starwood Property Trust
+  position: Software Engineering Intern
+  duration: May &mdash; August 2025, 2026
+  summary:
+  bullets:
+    - Developed Graph based Retrieval Augmented Generation (GraphRAG) framework designed to enable fast search in highly complex legal documents
+    - Collaborated with business teams and legal department to understand project requirement
+    - Gave multiple presentations to key project stakeholders to ensure company wide understanding and seamless transition to production deployment
+
+- company: Security Department Services
+  position: Software Engineering Intern
+  duration:  June &mdash; July 2024
+  summary: 
+  bullets:
+    - Developed full-stack Retrieval Augmented Generation (RAG) LLM app focussed on ensuring data security and privacy
+    - Implemented PostgreSQL database with LlamaIndex framework
+    - Collaborated with project lead on solving roadblocks and daily progress checks
+
+- company: Big Brothers Big Sisters Miami
+  position: Volunteer Robotics Instructor
+  duration:   May &mdash; August 2022
+  summary: 
+  bullets:
+    - Created and taught a custom curriculum to teach engineering and programming of Lego robots
+    - Set up labs and led hands-on activities to build lego robots
+    - Worked with underprivileged students to inspire them to enter careers in engineering and technology
+
