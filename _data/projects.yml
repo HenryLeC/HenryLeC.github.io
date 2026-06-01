@@ -1,14 +1,15 @@
-- project: Pipelined RISCV Core 
-  tech: Verilog, Wishbone, UART
-  duration: December 2025 &mdash; Present
-  # url: "#"
-  # url_title: #
+- project: Low Latency 25Gb Ethernet Soft MAC, PHY, TCP/IP Stack
+  tech: System Verilog, CocoTB, Vivado, Ethernet
+  duration: August 2026 &mdash; Present
+  url: https://github.com/HenryLeC/fpga_ethernet
+  url_title: github.com/HenryLeC/fpga_ethernet
   description:
   bullets:
-    - Implemented 64 bit RISCV core with integer multiply in Verilog
-    - von Neumann Architecture to allow loading programs at runtime
-    - Compiled GCC for the core and tested multiple programs
-    - Memory access and UART interface implemented with fully compliant Wishbone bus
+    - Implemented low latency MAC, PHY, and IPV4 stack in FPGA logic with UDP packet generation and decoding
+    - Implemented on XCKU3+ FPGA from AMD Xilinx
+    - Test coverage with CocoTB unit tests with Verilator
+    - Industry Standard Bus protocols including AMBA AXI-Stream and IEEE 802.3 XGMII
+    - Future Plans to extend to a Compute-In-Network style Smart NIC
 
 
 - project: FPGA Matrix Multiplier
