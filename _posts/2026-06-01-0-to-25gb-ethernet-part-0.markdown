@@ -46,3 +46,15 @@ This is the next layer in the stack and one that we will roll into the MAC layer
 #### MAC (Media Access Control) + RS (Reconciliation)
 
 The Media Access Control and Reconciliation sublayers convert from the upper layers of the OSI reference models to the the Data Link and Physical layers.
+
+## Future Posts:
+<ul>
+{% assign reversed_posts = site.posts | reverse %}
+{% for post in reversed_posts %}
+  <li>
+    <a href="{{ post.url }}">
+      {{ post.title }}
+    </a> {% if post.url == page.url %} (this post) {% endif %}
+  </li>
+{% endfor %}
+</ul>
